@@ -90,6 +90,18 @@ Or paste the prompt content from `prompts/generate-docs.md` directly into the ag
 
 The agent will inspect your codebase and fill in all the `docs/ai/` files with real content specific to your project.
 
+### Step 3 — Generate roadmap (optional, if you have milestones)
+
+If your project uses milestones or multiple interdependent specs, group specs and generate a roadmap so the AI understands what's done, what's active, and what depends on what. This extracts contracts from `plan.md` files and sets spec statuses and suggested branch names.
+
+Run the prompt:
+
+```
+Read prompts/generate-roadmap.md and follow its instructions.
+```
+
+(If you don't use milestones, skip this step.)
+
 ### Step 3 — (Frontend) Generate your design system
 
 If your project has a frontend, run the design system generation prompt:
