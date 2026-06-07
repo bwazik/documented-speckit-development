@@ -38,6 +38,7 @@ project-root/
 ├── docs/
 │   └── ai/
 │       ├── context.md                ← ✅ ALWAYS READ — project overview, stack, rules
+│       ├── roadmap.md                ← milestone plans, spec statuses, dependency map
 │       ├── architecture.md           ← modules, boundaries, data flow
 │       ├── security-policy.md        ← auth, tenancy, PII, permissions
 │       ├── coding-standards.md       ← patterns, conventions, what to avoid
