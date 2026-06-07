@@ -101,3 +101,23 @@ Response: { ... }
 - [e.g. The existing `UserService` handles X — extend it, don't create a new one]
 - [e.g. Reuse the `TenantScope` trait — don't reimplement scoping]
 - [add more]
+
+---
+
+<!-- Implementation guidance: ensure the plan's implementation details are written so a low-capacity model can implement the easy parts. Instead of a dedicated section, include the following items inline where they belong (Technical Approach, Affected Modules, Implementation Notes, or Contracts):
+
+- One-line summary of the approach
+- Key decisions (bulleted) with brief rationale
+- Exact files to edit (paths)
+- Minimal API contracts / function signatures (request/response examples)
+- Minimal, copy-pasteable code snippets for core logic (match project language)
+- Two simple test cases (input → expected output)
+
+Keep items concise and copy-paste ready. Mark uncertain items with `<!-- TODO: verify -->`. -->
+
+Checklist before marking plan ready for implementation:
+- [ ] One-line summary present
+- [ ] Files-to-edit list provided
+- [ ] Minimal code snippet included and runnable
+- [ ] Two simple tests provided
+- [ ] Any uncertain items are marked `<!-- TODO: verify -->`

@@ -61,6 +61,10 @@
 3. [e.g. All user inputs must be validated before hitting the database]
 4. [add more]
 
+## Implementation Guidelines
+
+- When a `plan.md` is created for a spec, write implementation details inline (within Technical Approach, Affected Modules, Implementation Notes, or Contracts) so low-capacity models can implement the easy parts directly. Include concise, copy-pasteable items where appropriate: one-line summary, files to edit, minimal API signatures, short code snippets, and simple test cases. Use `<!-- TODO: verify -->` for uncertain items.
+
 ---
 
 ## What To Avoid

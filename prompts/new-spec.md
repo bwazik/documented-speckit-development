@@ -47,3 +47,13 @@ Review it and then:
 - Once happy, ask: *"Create plan.md for specs/[number]-[name]/ based on the approved spec"*
 
 The agent will read the spec + `docs/ai/architecture.md` + `docs/ai/security-policy.md` and generate a technical plan.
+
+Implementation requirement: write the implementation details inline in the plan so that a low-capacity model can implement the easy parts directly. Across the existing plan sections (Technical Approach, Affected Modules / Files, Implementation Notes) include, as appropriate and copy-paste ready:
+- One-line summary of the approach
+- Key decisions (bulleted) with short rationale
+- Exact files to edit (paths)
+- Minimal API contracts or function signatures (request/response examples)
+- Minimal, copy-pasteable code snippets for core logic (match project language)
+- Two simple test cases (input → expected output)
+
+Keep these items concise and avoid long prose; mark uncertain details with `<!-- TODO: verify -->` so humans can review.

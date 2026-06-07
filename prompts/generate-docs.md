@@ -105,6 +105,18 @@ If you don't find evidence of something (e.g. no tenant scoping), write:
 
 ## Step 9 — Report back
 
+## Spec plans — implementable details for low-capacity LLMs
+
+When generating `plan.md` for a spec, ensure implementation details are written inline (within Technical Approach, Affected Modules, Implementation Notes, or Contracts sections) so low-capacity models can implement the easy parts directly. As appropriate, include concise, copy-pasteable items:
+	- One-line summary of the approach
+	- Key decisions (bulleted) with short rationale
+	- Files to edit (explicit paths)
+	- Minimal API contracts or function signatures (request/response examples)
+	- Minimal, copy-pasteable code snippet for the core logic (language matching the project)
+	- Two simple test cases (input → expected output)
+
+Keep these items short and avoid long, explanatory prose. Use `<!-- TODO: verify -->` where details need human confirmation.
+
 After generating all files, give a brief summary:
 - Which files were generated
 - What you were confident about vs. what needs human review (mark those with `<!-- TODO: verify -->`)
